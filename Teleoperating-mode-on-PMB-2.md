@@ -48,6 +48,6 @@ and
 
 for rotating about itself. 0.3 means that this will make TIAGo rotate about itself leftwards at 0.3 rad/s. 
 
-
-[ROS tutorial]: http://wiki.ros.org/Robots/PMB-2 "ROS tutorial"
-[PMB-2 Manual]: http://pal-robotics.com "Must be requested from the manufacturer"
+# References:
+1. [ROS tutorial](http://wiki.ros.org/Robots/PMB-2)
+2. [PMB-2 Manual](http://pal-robotics.com). Must be requested from the manufacturer.
