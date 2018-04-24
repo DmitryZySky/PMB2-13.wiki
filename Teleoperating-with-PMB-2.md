@@ -1,6 +1,6 @@
 
 **PMB-2** can be teleoperated with these ways:
-1. [**Joystick**](https://github.com/DmitryZySky/PMB2-13/wiki/Teleoperating-with-PMB-2#joystick)
+1. **Joystick**
 2. *Keyboard*
 3. *Send commands directly '/mobile_base_controller/cmd_vel'*
 
@@ -33,7 +33,7 @@ If you need teleoperating PMB-2 through sending commands you can try this way:
 2. Run simulation from the guide
 3. Then open another terminal and insert these commands:
 >cd ~/tiago_public_ws
-source ./devel/setup.bash
+>source ./devel/setup.bash
 
 and 
 >rostopic pub /mobile_base_controller/cmd_vel geometry_msgs/Twist -r 3 -- '[0.5,0.0,0.0]' '[0.0, 0.0, 0.0]
