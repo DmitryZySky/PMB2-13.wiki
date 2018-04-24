@@ -20,7 +20,7 @@ To teleoperate PMB-2 with joystick you should:
 To teleoperate PMB-2 with keyboard you should:
 1. Use installation [guide](http://wiki.ros.org/Robots/PMB-2/indigo_install) for PMB-2
 2. Following command should be run in another terminal to control the robot with the keyboard arrow keys
->cd ~/tiago_public_ws
+>cd ~/pmb2_public_ws
 
 >source ./devel/setup.bash
 
@@ -34,7 +34,7 @@ If you need teleoperating PMB-2 through sending commands you can try this way:
 1. Use installation [guide](http://wiki.ros.org/Robots/PMB-2/indigo_install) for PMB-2
 2. Run simulation from the guide
 3. Then open another terminal and insert these commands:
->cd ~/tiago_public_ws
+>cd ~/pmb2_public_ws
 
 >source ./devel/setup.bash
 
