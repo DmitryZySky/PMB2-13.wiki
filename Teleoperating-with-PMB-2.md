@@ -2,7 +2,7 @@
 **PMB-2** can be teleoperated with these ways:
 1. **Joystick**
 2. *Keyboard*
-3. *Send commands directly '/mobile_base_controller/cmd_vel'*
+3. *Send commands directly to '/mobile_base_controller/cmd_vel'*
 
 # Joystick
 
