@@ -1,6 +1,6 @@
 
 **PMB-2** can be teleoperated with these ways:
-1. **Joystick**
+1. [**Joystick**](https://github.com/DmitryZySky/PMB2-13/wiki/Teleoperating-with-PMB-2#joystick)
 2. *Keyboard*
 3. *Send commands directly '/mobile_base_controller/cmd_vel'*
 
