@@ -15,7 +15,8 @@ To teleoperate PMB-2 with joystick you should:
 
 # Keyboard
 
->This way for more advanced user and have been tested only in simulation.< 
+>This way for more advanced user and have been tested only in simulation.
+
 To teleoperate PMB-2 with keyboard you should:
 1. Use installation [guide](http://wiki.ros.org/Robots/PMB-2/indigo_install) for PMB-2
 2. Following command should be run in another terminal to control the robot with the keyboard arrow keys
