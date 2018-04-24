@@ -6,7 +6,7 @@
 
 # Joystick
 
-To teleoperate PMB-2 with joystick you should: 
+For teleoperating PMB-2 with joystick you should: 
 1. Power up PMB-2
 2. Wait till PMB-2 activates
 3. Plug-in joystick USB cable to the PMB-2 USB slot.
